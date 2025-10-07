@@ -1,0 +1,7 @@
+Contract_ID,Supplier,Contract_Value,Start_Date,Duration_Days,End_Date,Renewal_Date,Status,Variance
+C001,Supplier A,87200,2025-03-12,330,2026-02-05,2026-03-30,Active,0.05
+C002,Supplier B,51200,2025-06-25,200,2025-12-12,2026-02-05,Completed,-0.02
+C003,Supplier C,43750,2025-09-01,250,2026-05-09,2026-06-15,Pending,0.08
+C004,Supplier D,68900,2025-01-18,180,2025-07-17,2025-09-11,Active,0.01
+C005,Supplier A,95300,2025-04-10,365,2026-04-10,2026-05-25,Active,-0.07
+C006,Supplier B,42350,2025-07-22,195,2026-02-02,2026-03-10,Completed,0.03
